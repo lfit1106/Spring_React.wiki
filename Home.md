@@ -33,7 +33,7 @@ react를 실행할 경우 frontend 폴더로 이동한 뒤에 실행해야 합�
 <br/>
 
 react는 실행 localhost:3000으로 실행이 됩니다. <br/>
-<p>
+
 ![image](https://github.com/lfit1106/Spring_React/assets/67989002/1f0039b7-6f3f-47de-9b69-ca3d3d701de8)
-</p>
+
 
