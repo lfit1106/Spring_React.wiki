@@ -23,6 +23,8 @@ repository가 JPA 사용의 호출 역할을 하기 때문에 별도의 명령�
 ***
 
 
+
+
 react를 실행할 경우 frontend 폴더로 이동한 뒤에 실행해야 합니다. <br/>
 
 ![image](https://github.com/lfit1106/Spring_React/assets/67989002/7e8eb4c3-28b1-407e-a5ae-36e9ca3f7167)
