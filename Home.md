@@ -6,4 +6,6 @@ cd src/main/frontend 폴더 내에서 리액트를 실행시킵니다.
 <p>
 npm start
 </p>
+<p>
 localhost:3000/api/list 에 접속하여 페이지가 정상적으로 뜨는 지 확인합니다.
+</p>
