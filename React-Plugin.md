@@ -12,3 +12,6 @@ npm install react-bootstrap bootstrap --save
 
 < axios >
 npm install axios --save
+
+< react-hook-form >
+npm install react-hook-form --save
