@@ -6,9 +6,9 @@ cd src/main/frontend 폴더 내에서 리액트를 실행시킵니다.
 <p>
 npm start
 </p>
-<p>
+<br/>
 localhost:3000/api/list 에 접속하여 페이지가 정상적으로 뜨는 지 확인합니다.
-</p>
+
 
 
 ***
@@ -26,13 +26,13 @@ repository가 JPA 사용의 호출 역할을 하기 때문에 별도의 명령�
 
 
 
-react를 실행할 경우 frontend 폴더로 이동한 뒤에 실행해야 합니다. <br/>
-<p>
+react를 실행할 경우 frontend 폴더로 이동한 뒤에 실행해야 합니다. <br/><br/>
+
 ![image](https://github.com/lfit1106/Spring_React/assets/67989002/7e8eb4c3-28b1-407e-a5ae-36e9ca3f7167)
-</p>
+<br/>
 <br/>
 
-react는 실행 localhost:3000으로 실행이 됩니다. <br/>
+react는 실행 localhost:3000으로 실행이 됩니다. <br/><br/>
 
 ![image](https://github.com/lfit1106/Spring_React/assets/67989002/1f0039b7-6f3f-47de-9b69-ca3d3d701de8)
 
