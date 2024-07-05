@@ -9,3 +9,13 @@ npm start
 <p>
 localhost:3000/api/list 에 접속하여 페이지가 정상적으로 뜨는 지 확인합니다.
 </p>
+
+
+***
+
+
+Springboot에서 제공하는 JPA를 사용하고 있기때문에 mybatis/ibatis 처럼 별도로 쿼리문을 작성하지 않게 되어 있습니다. <br/>
+controller > service > repository  / entity 로 구성되어 있습니다.<br/>
+repository가 JPA 사용의 호출 역할을 하기 때문에 별도의 명령어들로 데이터를 조회하거나 가져올 수 있습니다. <br/>
+
+
